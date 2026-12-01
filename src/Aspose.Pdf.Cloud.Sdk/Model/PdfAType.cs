@@ -61,6 +61,24 @@ namespace Aspose.Pdf.Cloud.Sdk.Model
         PDFA1B,
         
         /// <summary>
+        /// Enum PDFA2A for "PDFA2A"
+        /// </summary>
+        [EnumMember(Value = "PDFA2A")]
+        PDFA2A,
+        
+        /// <summary>
+        /// Enum PDFA2B for "PDFA2B"
+        /// </summary>
+        [EnumMember(Value = "PDFA2B")]
+        PDFA2B,
+        
+        /// <summary>
+        /// Enum PDFA2U for "PDFA2U"
+        /// </summary>
+        [EnumMember(Value = "PDFA2U")]
+        PDFA2U,
+        
+        /// <summary>
         /// Enum PDFA3A for "PDFA3A"
         /// </summary>
         [EnumMember(Value = "PDFA3A")]
@@ -70,7 +88,31 @@ namespace Aspose.Pdf.Cloud.Sdk.Model
         /// Enum PDFA3B for "PDFA3B"
         /// </summary>
         [EnumMember(Value = "PDFA3B")]
-        PDFA3B
+        PDFA3B,
+        
+        /// <summary>
+        /// Enum PDFA3U for "PDFA3U"
+        /// </summary>
+        [EnumMember(Value = "PDFA3U")]
+        PDFA3U,
+        
+        /// <summary>
+        /// Enum PDFA4 for "PDFA4"
+        /// </summary>
+        [EnumMember(Value = "PDFA4")]
+        PDFA4,
+        
+        /// <summary>
+        /// Enum PDFA4E for "PDFA4E"
+        /// </summary>
+        [EnumMember(Value = "PDFA4E")]
+        PDFA4E,
+        
+        /// <summary>
+        /// Enum PDFA4F for "PDFA4F"
+        /// </summary>
+        [EnumMember(Value = "PDFA4F")]
+        PDFA4F
     }
 
 }

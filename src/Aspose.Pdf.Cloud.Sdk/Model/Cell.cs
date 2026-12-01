@@ -64,8 +64,9 @@ namespace Aspose.Pdf.Cloud.Sdk.Model
         /// <param name="RowSpan">Gets or sets the row span.</param>
         /// <param name="Width">Gets or sets the column width.</param>
         /// <param name="HtmlFragment">Gets or sets Html fragment.</param>
+        /// <param name="MDFragment">Gets or sets MD format fragment.</param>
         /// <param name="Images">Gets or sets ImageFragment list.</param>
-        public Cell(bool? IsNoBorder = default(bool?), MarginInfo Margin = default(MarginInfo), BorderInfo Border = default(BorderInfo), Color BackgroundColor = default(Color), string BackgroundImageFile = default(string), string BackgroundImageStorageFile = default(string), HorizontalAlignment Alignment = default(HorizontalAlignment), TextState DefaultCellTextState = default(TextState), List<TextRect> Paragraphs = default(List<TextRect>), bool? IsWordWrapped = default(bool?), VerticalAlignment VerticalAlignment = default(VerticalAlignment), int? ColSpan = default(int?), int? RowSpan = default(int?), double? Width = default(double?), string HtmlFragment = default(string), List<ImageFragment> Images = default(List<ImageFragment>))
+        public Cell(bool? IsNoBorder = default(bool?), MarginInfo Margin = default(MarginInfo), BorderInfo Border = default(BorderInfo), Color BackgroundColor = default(Color), string BackgroundImageFile = default(string), string BackgroundImageStorageFile = default(string), HorizontalAlignment Alignment = default(HorizontalAlignment), TextState DefaultCellTextState = default(TextState), List<TextRect> Paragraphs = default(List<TextRect>), bool? IsWordWrapped = default(bool?), VerticalAlignment VerticalAlignment = default(VerticalAlignment), int? ColSpan = default(int?), int? RowSpan = default(int?), double? Width = default(double?), string HtmlFragment = default(string), string MDFragment = default(string), List<ImageFragment> Images = default(List<ImageFragment>))
         {
             this.IsNoBorder = IsNoBorder;
             this.Margin = Margin;
@@ -82,6 +83,7 @@ namespace Aspose.Pdf.Cloud.Sdk.Model
             this.RowSpan = RowSpan;
             this.Width = Width;
             this.HtmlFragment = HtmlFragment;
+            this.MDFragment = MDFragment;
             this.Images = Images;
         }
         
@@ -191,6 +193,13 @@ namespace Aspose.Pdf.Cloud.Sdk.Model
         public string HtmlFragment { get; set; }
 
         /// <summary>
+        /// Gets or sets MD format fragment.
+        /// </summary>
+        /// <value>Gets or sets MD format fragment.</value>
+        [DataMember(Name="MDFragment", EmitDefaultValue=false)]
+        public string MDFragment { get; set; }
+
+        /// <summary>
         /// Gets or sets ImageFragment list.
         /// </summary>
         /// <value>Gets or sets ImageFragment list.</value>
@@ -220,6 +229,7 @@ namespace Aspose.Pdf.Cloud.Sdk.Model
             sb.Append("  RowSpan: ").Append(RowSpan).Append("\n");
             sb.Append("  Width: ").Append(Width).Append("\n");
             sb.Append("  HtmlFragment: ").Append(HtmlFragment).Append("\n");
+            sb.Append("  MDFragment: ").Append(MDFragment).Append("\n");
             sb.Append("  Images: ").Append(Images).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
@@ -333,6 +343,11 @@ namespace Aspose.Pdf.Cloud.Sdk.Model
                     this.HtmlFragment.Equals(other.HtmlFragment)
                 ) && 
                 (
+                    this.MDFragment == other.MDFragment ||
+                    this.MDFragment != null &&
+                    this.MDFragment.Equals(other.MDFragment)
+                ) && 
+                (
                     this.Images == other.Images ||
                     this.Images != null &&
                     this.Images.SequenceEqual(other.Images)
@@ -380,6 +395,8 @@ namespace Aspose.Pdf.Cloud.Sdk.Model
                     hash = hash * 59 + this.Width.GetHashCode();
                 if (this.HtmlFragment != null)
                     hash = hash * 59 + this.HtmlFragment.GetHashCode();
+                if (this.MDFragment != null)
+                    hash = hash * 59 + this.MDFragment.GetHashCode();
                 if (this.Images != null)
                     hash = hash * 59 + this.Images.GetHashCode();
                 return hash;

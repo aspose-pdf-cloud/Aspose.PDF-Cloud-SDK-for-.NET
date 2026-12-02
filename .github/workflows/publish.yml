@@ -46,7 +46,10 @@ jobs:
           gh release download --repo "${{ github.repository }}" --pattern '*.nupkg' --dir artifacts
           echo "Downloaded assets:"
           ls -la artifacts
-
+          
+      - name: Debug secret
+        run: echo ${{ secrets.NUGET_USER }}
+  
       # Exchange the GitHub OIDC token for a short-lived nuget.org API key.
       - name: NuGet login (OIDC → temporary API key)
         uses: NuGet/login@v1

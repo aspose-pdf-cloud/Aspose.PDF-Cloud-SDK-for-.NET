@@ -20,6 +20,7 @@ Name | Type | Description | Notes
 **RowSpan** | **int?** | Gets or sets the row span. | [optional] 
 **Width** | **double?** | Gets or sets the column width. | [optional] 
 **HtmlFragment** | **string** | Gets or sets Html fragment. | [optional] 
+**MDFragment** | **string** | Gets or sets MD format fragment. | [optional] 
 **Images** | [**List&lt;ImageFragment&gt;**](ImageFragment.md) | Gets or sets ImageFragment list. | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
